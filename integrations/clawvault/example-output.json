@@ -1,0 +1,25 @@
+{
+  "working_on": [
+    "[Newsletter Launch — Board] Draft and publish Issue #1",
+    "[Newsletter Launch — Board] Set up Beehiiv account with custom domain"
+  ],
+  "blocked": [
+    "[Newsletter Launch — Board] Custom domain DNS propagation — waiting on registrar (est. 24h)"
+  ],
+  "decisions": [
+    "[2026-03-01] Topic focus: productivity + AI tools (Newsletter Launch — Board)",
+    "[2026-03-02] Platform: Beehiiv (Newsletter Launch — Board)",
+    "[2026-03-02] Frequency: weekly on Thursdays (Newsletter Launch — Board)",
+    "[2026-03-05] No paid ads until 1,000 subscribers (Newsletter Launch — Board)",
+    "[2026-03-10] Use personal network outreach before any public promotion (Newsletter Launch — Board)"
+  ],
+  "next": "[Newsletter Launch — Board] Initial subscriber push — email personal network",
+  "updated_at": "2026-03-14T17:00:00.000Z",
+  "boards_parsed": 1,
+  "boards": [
+    {
+      "board": "Newsletter Launch — Board",
+      "path": "/path/to/notes/Newsletter Launch — Board.md"
+    }
+  ]
+}

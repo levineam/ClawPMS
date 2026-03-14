@@ -124,6 +124,29 @@ See [`docs/session-lifecycle.md`](docs/session-lifecycle.md) for the recommended
 
 ---
 
+## Integrations
+
+### [ClawVault](integrations/clawvault/README.md) — Parse boards into structured JSON
+
+ClawVault is a standalone Node.js script that reads your active PMS board files and outputs a structured JSON snapshot of current project state:
+
+- `working_on` — tasks in progress across all boards
+- `blocked` — active blockers
+- `decisions` — the 5 most recent decisions with dates
+- `next` — the next task ready to start
+
+Zero dependencies. Works with any notes directory.
+
+```bash
+node integrations/clawvault/parse-boards.js /path/to/your/notes
+```
+
+Pipe the output into your AI assistant's context at session start so it knows exactly where every project stands — without reading every board file from scratch.
+
+→ [Full docs and integration guide](integrations/clawvault/README.md)
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
